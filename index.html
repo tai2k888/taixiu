@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" class="css" />
+    <title>Tài Xỉu Đặt 1 Ăn 10</title>
+  </head>
+  <body>
+    <h1>Tài Xỉu Đặt 1 Ăn 10</h1>
+    <div class="betting-area">
+      <div id="balance-display">Số dư: 10,000,000 VNĐ</div>
+      <input
+        type="number"
+        id="tienCuoc"
+        placeholder="Nhập tiền (tối thiểu 100k)"
+      />
+      <div class="choices">
+        <button id="btnTai" class="btn-choice" onclick="chonCua('TAI')">
+          CHỌN TÀI
+        </button>
+        <button id="btnXiu" class="btn-choice" onclick="chonCua('XỈU')">
+          CHỌN XỈU
+        </button>
+      </div>
+      <div id="thongBaoCuoc" style="color: yellow; margin-top: 10px">
+        Chưa chọn cửa
+      </div>
+    </div>
+    <div class="dice-container">
+      <div id="die1" class="die">?</div>
+      <div id="die2" class="die">?</div>
+      <div id="die3" class="die">?</div>
+    </div>
+
+    <button onclick="choiTaiXiu()">Lắc Xúc Xắc</button>
+
+    <div id="result">Kết quả sẽ hiện ở đây</div>
+
+    <script src="./javascript/java.js"></script>
+  </body>
+</html>
